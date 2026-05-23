@@ -1,0 +1,6 @@
+{
+  "name": "MavenLung",
+  "description": "Pusat literasi, simulasi kenyamanan napas, asisten kontrol rokok, dan database faskes rujukan penyakit paru nasional (TBC, Asma, & Pneumonia).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

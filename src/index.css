@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-clinical-50: #f2f8f8;
+  --color-clinical-100: #e1eff1;
+  --color-clinical-200: #c6e0e3;
+  --color-clinical-300: #a1ccd0;
+  --color-clinical-400: #71abb2;
+  --color-clinical-500: #0f5a5c;
+  --color-clinical-600: #178385;
+  --color-clinical-700: #136a6c;
+  --color-clinical-800: #105557;
+  --color-clinical-900: #0d4243;
+  --color-sage-dark: #1e2d2f;
+  --color-sage-light: #f0f6f6;
+  --color-sage-backdrop: #f4f8f8;
+}
+
+/* Custom aesthetic variables and soft shadows */
+.clinical-glow {
+  box-shadow: 0 4px 30px rgba(15, 90, 92, 0.03);
+  backdrop-filter: blur(8px);
+}
+
+.clinical-shadow-lg {
+  box-shadow: 0 10px 40px -10px rgba(15, 90, 92, 0.08);
+}
+
+/* Custom scrollbars for side-panels or modals */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c6e0e3;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a1ccd0;
+}
